@@ -129,15 +129,8 @@
 
         activeCalendars.set(popup, calendar);
 
-        // Read font from .elementor-field-group > label and apply to calendar
-        var labelElement = targetInput.closest('.elementor-field-group');
-        if (labelElement) {
-            var label = labelElement.querySelector('label');
-            if (label) {
-                var computedStyle = window.getComputedStyle(label);
-                popup.style.fontFamily = computedStyle.fontFamily;
-            }
-        }
+        // Set default font to Vazirmatn
+        popup.style.fontFamily = 'VazirMatn, Vazir, Vazirmatn, VazirmatnVF, sans-serif';
 
         // Prevent clicks inside popup from closing other popups
         popup.addEventListener('click', function (e) {
