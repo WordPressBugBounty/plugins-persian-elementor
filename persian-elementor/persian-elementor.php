@@ -4,7 +4,7 @@
  * Plugin Name: المنتور فارسی
  * Plugin URI: 
  * Description: بسته کامل فارسی‌ساز المنتور با 13 فونت ایرانی، ترجمه المنتور و المنتور پرو، آیکون‌های ایرانی، تقویم شمسی، ویجت‌های نقشه نشان و آپارات.
- * Version: 2.8.2
+ * Version: 2.8.3
  * Author: المنتور فارسی
  * Author URI: 
  * Text Domain: persian-elementor
@@ -54,7 +54,7 @@ final class Persian_Elementor
     {
         define('PERSIAN_ELEMENTOR', plugin_dir_path(__FILE__));
         define('PERSIAN_ELEMENTOR_URL', plugin_dir_url(__FILE__));
-        define('PERSIAN_ELEMENTOR_VERSION', '2.8.2');
+        define('PERSIAN_ELEMENTOR_VERSION', '2.8.3');
     }
 
     public function load_textdomain()
