@@ -19,7 +19,7 @@ class Persian_Elementor_Form_Fields {
     public static function init() {
         // Check if form fields are enabled in settings
         $options = get_option('persian_elementor', []);
-        if (!($options['efa-form-fields'] ?? true)) {
+        if (!($options['efa-datepicker'] ?? true)) {
             return;
         }
         

@@ -3,9 +3,9 @@ author: المنتور فارسی
 Contributors: mohammadr3z
 Tags: elementor,persian,المنتور
 Requires at least: 5.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.8.3
+Stable tag: 2.8.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,8 +102,6 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 == Installation ==
 1. Upload `persian-elementor` folder to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
-== Changelog ==
-
 
 == Frequently Asked Questions ==
 
@@ -119,6 +117,10 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
 == Changelog ==
+= 2.8.4 =
+* جدید: اضافه شدن انتخابگر تاریخ و زمان شمسی در ویرایشگر المنتور و پشتیبانی از ویجت شمارش معکوس
+* بهبود: سازگاری کامل تاریخ ارسال‌های فرم المنتور پرو با افزونه‌های شمسی‌ساز وردپرس
+
 = 2.8.3 =
 * بهبود: نمایش ویجت‌های اتمیک (آپارات و تاریخ شمسی) تنها در صورت فعال بودن قابلیت ویجت‌های اتمیک المنتور
 

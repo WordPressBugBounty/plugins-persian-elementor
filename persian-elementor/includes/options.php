@@ -72,9 +72,9 @@ function persian_elementor_settings_page(): void {
 
     // Add Widget Settings section
     $widget_fields = [
-        'efa-form-fields' => [
-            'label' => 'فیلد فرم تاریخ شمسی',
-            'desc' => 'با فعال کردن این گزینه، فیلد تاریخ شمسی به فرم‌های المنتور اضافه می‌شود.',
+        'efa-datepicker' => [
+            'label' => 'تقویم شمسی',
+            'desc' => 'با فعال کردن این گزینه، تقویم شمسی در ویرایشگر المنتور و فیلد تاریخ شمسی در فرم‌ها فعال می‌شود.',
             'icon' => 'dashicons-calendar-alt',
         ],
         'efa-aparat-video' => [
