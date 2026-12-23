@@ -3,9 +3,9 @@ author: المنتور فارسی
 Contributors: mohammadr3z
 Tags: elementor,persian,المنتور
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.8.4
+Stable tag: 2.8.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,6 +117,10 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
 == Changelog ==
+= 2.8.5 =
+* بهبود صفحه تنظیمات
+* بهبود: افزایش امنیت پیش‌نمایش ویرایشگر المنتور در ویجت دکمه زرین‌پال با escape کردن متن دکمه
+
 = 2.8.4 =
 * جدید: اضافه شدن انتخابگر تاریخ و زمان شمسی در ویرایشگر المنتور و پشتیبانی از ویجت شمارش معکوس
 * بهبود: سازگاری کامل تاریخ ارسال‌های فرم المنتور پرو با افزونه‌های شمسی‌ساز وردپرس
